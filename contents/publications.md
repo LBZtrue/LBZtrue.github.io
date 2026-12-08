@@ -1,5 +1,5 @@
 ### <span style="color: #3948D2;">**本人论文**</span>
-- Liu C, **Li B**, Xia X, et al. A Workflow-Aware Benchmark Reveals Stage-Specific Performance Constraints of Large Language Models in Functional Evidence Interpretation[J]. npj Genomic Medicine, 2026, 录用待刊. （Nature旗下npj系列期刊，JCR-Q1，中科院医学2区，遗传学1区，共同一作）
+- Liu C, **Li B**, Xia X, et al. A Workflow-Aware Benchmark Reveals Stage-Specific Performance Constraints of Large Language Models in Functional Evidence Interpretation[J]. npj Genomic Medicine, 2026, 录用待刊. （Nature旗下npj系列期刊，JCR-Q1，中科院医学2区，遗传学1区，共同一作，Collection: Artificial Intelligence in Genomic Medicine）
 
 - Yuan X, **Li B**, Liu C, et al. PBD: A Manually Curated Full-Chain Benchmark Dataset for Evaluating LLMs on ACMG PS3/BS3 Functional Evidence Acquisition[C]//2025 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). [S.l.]: IEEE, 2025: 1937-1940. （CCF-B类会议，与导师共同一作）<br>
 DOI: <code>https://doi.org/10.1109/BIBM66473.2025.11357115</code>
